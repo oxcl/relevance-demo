@@ -1,6 +1,6 @@
 {
   "appId": "reddit",
-  "status": "ok",
+  "status": "needs-review",
   "releases": [
     {
       "version": "2026.40.0",
@@ -217,7 +217,14 @@
     }
   ],
   "targetVersion": "2026.40.0",
-  "attention": null,
+  "attention": {
+    "kind": "selection-changed",
+    "message": "Patches you picked are no longer offered by Morphe 2.5.0: Glass navigation bar",
+    "at": "2026-12-05T03:01:48.972Z",
+    "details": [
+      "Glass navigation bar"
+    ]
+  },
   "current": {
     "version": "2026.40.0",
     "versionCode": 2147483647,
@@ -302,7 +309,7 @@
   },
   "configHash": "666c8a4dc11fb616",
   "patchVersion": "2.4.0",
-  "checkedAt": "2026-12-04T10:47:57.899Z",
+  "checkedAt": "2026-12-05T03:01:48.972Z",
   "latestAvailable": "2026.48.0",
   "sourceCert": {
     "sha256": [
