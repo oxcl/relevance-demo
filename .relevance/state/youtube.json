@@ -1,6 +1,6 @@
 {
   "appId": "youtube",
-  "status": "ok",
+  "status": "needs-review",
   "releases": [
     {
       "version": "21.23.492",
@@ -349,7 +349,14 @@
     "firstSeen": "2026-11-27T23:58:10.488Z",
     "version": "21.23.492"
   },
-  "attention": null,
+  "attention": {
+    "kind": "selection-changed",
+    "message": "Patches you picked are no longer offered by Morphe 2.5.0: Skip live Shorts",
+    "at": "2026-12-05T03:01:50.765Z",
+    "details": [
+      "Skip live Shorts"
+    ]
+  },
   "current": {
     "version": "21.23.492",
     "versionCode": 1561177001,
@@ -495,6 +502,6 @@
   },
   "configHash": "81dcf67984fa7a4b",
   "patchVersion": "2.4.0",
-  "checkedAt": "2026-12-04T10:48:00.054Z",
+  "checkedAt": "2026-12-05T03:01:50.765Z",
   "latestAvailable": "21.47.483-SECONDARY"
 }
