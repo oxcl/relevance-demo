@@ -26,7 +26,7 @@
       "durationMs": 14079
     }
   ],
-  "targetVersion": "7.4.0",
+  "targetVersion": "7.5.0",
   "sourceCert": {
     "sha256": [
       "0b6c9515afb195fac59601696ba0a7907a0b217ccf720b43148427ccf64343e7"
@@ -49,6 +49,6 @@
   },
   "configHash": "4530bd9c31b2355e",
   "attention": null,
-  "checkedAt": "2026-12-06T02:42:06.708Z",
-  "latestAvailable": "7.4.0"
+  "checkedAt": "2026-12-07T02:51:16.676Z",
+  "latestAvailable": "7.5.0"
 }
