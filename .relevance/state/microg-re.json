@@ -1,7 +1,20 @@
 {
   "appId": "microg-re",
-  "status": "building",
+  "status": "ok",
   "releases": [
+    {
+      "version": "7.6.1",
+      "versionCode": 255070337,
+      "tag": "microg-re-7.6.1-4530bd",
+      "date": "2026-12-11T11:07:45.051Z",
+      "size": 113696359,
+      "sha256": "a6a9a270d5d02443665b270939043ecc0c6052d703993831071e033d23b1b1dc",
+      "apk": "app.revanced.android.gms_255070337_4530bd.apk",
+      "url": "https://github.com/oxcl/relevance-demo/releases/download/microg-re-7.6.1-4530bd/app.revanced.android.gms_255070337_4530bd.apk",
+      "patches": [],
+      "tool": "none",
+      "sourceVersion": "7.6.1"
+    },
     {
       "version": "7.6.0",
       "versionCode": 255070334,
@@ -46,9 +59,10 @@
     {
       "runId": 48770071081,
       "version": "7.6.1",
-      "status": "running",
+      "status": "success",
       "at": "2026-12-11T11:07:30.508Z",
-      "trigger": "schedule"
+      "trigger": "schedule",
+      "durationMs": 14740
     },
     {
       "runId": 48519793117,
@@ -84,17 +98,17 @@
     "version": "7.4.0"
   },
   "current": {
-    "version": "7.6.0",
-    "versionCode": 255070334,
-    "tag": "microg-re-7.6.0-4530bd",
-    "date": "2026-12-10T09:57:02.726Z",
-    "size": 113655175,
-    "sha256": "f645712eabd351449636ec7c67b6438082d33916160620ca8e4b8670b08a77d1",
-    "apk": "app.revanced.android.gms_255070334_4530bd.apk",
-    "url": "https://github.com/oxcl/relevance-demo/releases/download/microg-re-7.6.0-4530bd/app.revanced.android.gms_255070334_4530bd.apk",
+    "version": "7.6.1",
+    "versionCode": 255070337,
+    "tag": "microg-re-7.6.1-4530bd",
+    "date": "2026-12-11T11:07:45.051Z",
+    "size": 113696359,
+    "sha256": "a6a9a270d5d02443665b270939043ecc0c6052d703993831071e033d23b1b1dc",
+    "apk": "app.revanced.android.gms_255070337_4530bd.apk",
+    "url": "https://github.com/oxcl/relevance-demo/releases/download/microg-re-7.6.1-4530bd/app.revanced.android.gms_255070337_4530bd.apk",
     "patches": [],
     "tool": "none",
-    "sourceVersion": "7.6.0"
+    "sourceVersion": "7.6.1"
   },
   "configHash": "4530bd9c31b2355e",
   "attention": null,
