@@ -219,9 +219,11 @@
   "targetVersion": "2026.40.0",
   "attention": {
     "kind": "selection-changed",
-    "message": "Patches you picked are no longer offered by Morphe 2.5.0: Glass navigation bar",
-    "at": "2026-12-05T03:01:48.972Z",
+    "message": "Patches you picked are no longer offered by Morphe 2.6.0: Download all from gallery, Download location, Glass navigation bar",
+    "at": "2026-12-15T15:40:09.784Z",
     "details": [
+      "Download all from gallery",
+      "Download location",
       "Glass navigation bar"
     ]
   },
@@ -309,7 +311,7 @@
   },
   "configHash": "666c8a4dc11fb616",
   "patchVersion": "2.4.0",
-  "checkedAt": "2026-12-05T03:01:48.972Z",
+  "checkedAt": "2026-12-15T15:40:09.784Z",
   "latestAvailable": "2026.48.0",
   "sourceCert": {
     "sha256": [
