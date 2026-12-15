@@ -351,8 +351,8 @@
   },
   "attention": {
     "kind": "selection-changed",
-    "message": "Patches you picked are no longer offered by Morphe 2.5.0: Skip live Shorts",
-    "at": "2026-12-05T03:01:50.765Z",
+    "message": "Patches you picked are no longer offered by Morphe 2.6.0: Skip live Shorts",
+    "at": "2026-12-15T15:40:12.687Z",
     "details": [
       "Skip live Shorts"
     ]
@@ -502,6 +502,6 @@
   },
   "configHash": "81dcf67984fa7a4b",
   "patchVersion": "2.4.0",
-  "checkedAt": "2026-12-05T03:01:50.765Z",
+  "checkedAt": "2026-12-15T15:40:12.687Z",
   "latestAvailable": "21.47.483-SECONDARY"
 }
