@@ -1,6 +1,6 @@
 {
   "appId": "binary-eye-mod",
-  "status": "ok",
+  "status": "building",
   "releases": [
     {
       "version": "1.76.1",
@@ -17,6 +17,13 @@
     }
   ],
   "history": [
+    {
+      "runId": 49954686351,
+      "version": "1.77.0",
+      "status": "running",
+      "at": "2026-12-17T01:54:36.327Z",
+      "trigger": "schedule"
+    },
     {
       "runId": 45791679349,
       "version": "1.76.1",
