@@ -1,7 +1,20 @@
 {
   "appId": "binary-eye-mod",
-  "status": "building",
+  "status": "ok",
   "releases": [
+    {
+      "version": "1.77.0",
+      "versionCode": 185,
+      "tag": "binary-eye-mod-1.77.0-7a4852",
+      "date": "2026-12-17T01:54:55.273Z",
+      "size": 7716410,
+      "sha256": "929c20bd99fafef014749921e6bbc80c85e98ae18fa69cab4e80f788b652dc6a",
+      "apk": "de.markusfisch.android.binaryeye.binaryeyemod_185_7a4852.apk",
+      "url": "https://github.com/oxcl/relevance-demo/releases/download/binary-eye-mod-1.77.0-7a4852/de.markusfisch.android.binaryeye.binaryeyemod_185_7a4852.apk",
+      "patches": [],
+      "tool": "none",
+      "sourceVersion": "1.77.0"
+    },
     {
       "version": "1.76.1",
       "versionCode": 184,
@@ -20,9 +33,10 @@
     {
       "runId": 49954686351,
       "version": "1.77.0",
-      "status": "running",
+      "status": "success",
       "at": "2026-12-17T01:54:36.327Z",
-      "trigger": "schedule"
+      "trigger": "schedule",
+      "durationMs": 19059
     },
     {
       "runId": 45791679349,
@@ -59,17 +73,17 @@
   ],
   "targetVersion": "1.77.0",
   "current": {
-    "version": "1.76.1",
-    "versionCode": 184,
-    "tag": "binary-eye-mod-1.76.1-7a4852",
-    "date": "2026-11-26T09:24:52.726Z",
-    "size": 7670576,
-    "sha256": "f215984475a1de464967353052b7f33afa7a6b1ccc9890b8f157aace4e0cd70b",
-    "apk": "de.markusfisch.android.binaryeye.binaryeyemod_184_7a4852.apk",
-    "url": "https://github.com/oxcl/relevance-demo/releases/download/binary-eye-mod-1.76.1-7a4852/de.markusfisch.android.binaryeye.binaryeyemod_184_7a4852.apk",
+    "version": "1.77.0",
+    "versionCode": 185,
+    "tag": "binary-eye-mod-1.77.0-7a4852",
+    "date": "2026-12-17T01:54:55.273Z",
+    "size": 7716410,
+    "sha256": "929c20bd99fafef014749921e6bbc80c85e98ae18fa69cab4e80f788b652dc6a",
+    "apk": "de.markusfisch.android.binaryeye.binaryeyemod_185_7a4852.apk",
+    "url": "https://github.com/oxcl/relevance-demo/releases/download/binary-eye-mod-1.77.0-7a4852/de.markusfisch.android.binaryeye.binaryeyemod_185_7a4852.apk",
     "patches": [],
     "tool": "none",
-    "sourceVersion": "1.76.1"
+    "sourceVersion": "1.77.0"
   },
   "configHash": "7a48526e83740e69",
   "attention": null,
