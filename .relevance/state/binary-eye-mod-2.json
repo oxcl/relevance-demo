@@ -1,7 +1,20 @@
 {
   "appId": "binary-eye-mod-2",
-  "status": "building",
+  "status": "ok",
   "releases": [
+    {
+      "version": "1.77.1",
+      "versionCode": 186,
+      "tag": "binary-eye-mod-2-1.77.1-359101",
+      "date": "2026-12-21T00:47:44.799Z",
+      "size": 7724833,
+      "sha256": "d4ca495d01d9d57b20669c90cbc752438fd02968a8afe8b2b9fde1159b6cfe26",
+      "apk": "de.markusfisch.android.binaryeye.binaryeyemod.clone_186_359101.apk",
+      "url": "https://github.com/oxcl/relevance-demo/releases/download/binary-eye-mod-2-1.77.1-359101/de.markusfisch.android.binaryeye.binaryeyemod.clone_186_359101.apk",
+      "patches": [],
+      "tool": "none",
+      "sourceVersion": "1.77.1"
+    },
     {
       "version": "1.77.0",
       "versionCode": 185,
@@ -33,9 +46,10 @@
     {
       "runId": 50702488548,
       "version": "1.77.1",
-      "status": "running",
+      "status": "success",
       "at": "2026-12-21T00:41:43.159Z",
-      "trigger": "schedule"
+      "trigger": "schedule",
+      "durationMs": 361809
     },
     {
       "runId": 49954689123,
@@ -63,17 +77,17 @@
     "version": "1.76.1"
   },
   "current": {
-    "version": "1.77.0",
-    "versionCode": 185,
-    "tag": "binary-eye-mod-2-1.77.0-359101",
-    "date": "2026-12-17T01:54:58.503Z",
-    "size": 7716410,
-    "sha256": "142faea59e99626c2b849092197ee31609a867439529edeaa6d8c1bbccc90a57",
-    "apk": "de.markusfisch.android.binaryeye.binaryeyemod.clone_185_359101.apk",
-    "url": "https://github.com/oxcl/relevance-demo/releases/download/binary-eye-mod-2-1.77.0-359101/de.markusfisch.android.binaryeye.binaryeyemod.clone_185_359101.apk",
+    "version": "1.77.1",
+    "versionCode": 186,
+    "tag": "binary-eye-mod-2-1.77.1-359101",
+    "date": "2026-12-21T00:47:44.799Z",
+    "size": 7724833,
+    "sha256": "d4ca495d01d9d57b20669c90cbc752438fd02968a8afe8b2b9fde1159b6cfe26",
+    "apk": "de.markusfisch.android.binaryeye.binaryeyemod.clone_186_359101.apk",
+    "url": "https://github.com/oxcl/relevance-demo/releases/download/binary-eye-mod-2-1.77.1-359101/de.markusfisch.android.binaryeye.binaryeyemod.clone_186_359101.apk",
     "patches": [],
     "tool": "none",
-    "sourceVersion": "1.77.0"
+    "sourceVersion": "1.77.1"
   },
   "configHash": "3591017c3369a69d",
   "attention": null,
