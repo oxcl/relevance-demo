@@ -58,5 +58,12 @@
   "configHash": "afee67df355fb55a",
   "attention": null,
   "checkedAt": "2026-12-22T02:51:12.757Z",
-  "latestAvailable": "0.3.19.252432"
+  "latestAvailable": "0.3.19.252432",
+  "sourceCert": {
+    "sha256": [
+      "9bd06727e62796c0130eb6dab39b73157451582cbd138e86c468acc395d14165"
+    ],
+    "firstSeen": "2026-12-22T02:51:40.099Z",
+    "version": "0.3.19.252432"
+  }
 }
