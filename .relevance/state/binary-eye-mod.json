@@ -71,7 +71,7 @@
       "durationMs": 18899
     }
   ],
-  "targetVersion": "1.77.0",
+  "targetVersion": "1.77.1",
   "current": {
     "version": "1.77.0",
     "versionCode": 185,
@@ -87,8 +87,8 @@
   },
   "configHash": "7a48526e83740e69",
   "attention": null,
-  "checkedAt": "2026-12-19T23:58:46.186Z",
-  "latestAvailable": "1.77.0",
+  "checkedAt": "2026-12-23T01:42:34.096Z",
+  "latestAvailable": "1.77.1",
   "sourceCert": {
     "sha256": [
       "9ecdbf0677dd50609c76c2ba05dbe362232327b10a1c37cd58722993d9fe5d57"
