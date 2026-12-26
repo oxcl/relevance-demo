@@ -351,9 +351,11 @@
   },
   "attention": {
     "kind": "selection-changed",
-    "message": "Patches you picked are no longer offered by Morphe 2.7.0: Skip live Shorts",
-    "at": "2026-12-23T01:42:42.784Z",
+    "message": "Patches you picked are no longer offered by Morphe 2.8.0: GmsCore support, PoToken provider, Skip live Shorts",
+    "at": "2026-12-26T01:41:01.609Z",
     "details": [
+      "GmsCore support",
+      "PoToken provider",
       "Skip live Shorts"
     ]
   },
@@ -502,6 +504,6 @@
   },
   "configHash": "81dcf67984fa7a4b",
   "patchVersion": "2.4.0",
-  "checkedAt": "2026-12-23T01:42:42.784Z",
+  "checkedAt": "2026-12-26T01:41:01.609Z",
   "latestAvailable": "21.47.483-SECONDARY"
 }
