@@ -1,7 +1,20 @@
 {
   "appId": "microg-re",
-  "status": "building",
+  "status": "ok",
   "releases": [
+    {
+      "version": "8.0.0",
+      "versionCode": 255070352,
+      "tag": "microg-re-8.0.0-4530bd",
+      "date": "2026-12-26T01:41:48.674Z",
+      "size": 117881389,
+      "sha256": "3257caf9d6326b4e80336e7795ffdc1c1b84d39322743cbe553934ad400ac016",
+      "apk": "app.morphe.android.gms_255070352_4530bd.apk",
+      "url": "https://github.com/oxcl/relevance-demo/releases/download/microg-re-8.0.0-4530bd/app.morphe.android.gms_255070352_4530bd.apk",
+      "patches": [],
+      "tool": "none",
+      "sourceVersion": "8.0.0"
+    },
     {
       "version": "7.6.2",
       "versionCode": 255070343,
@@ -72,9 +85,10 @@
     {
       "runId": 51878950538,
       "version": "8.0.0",
-      "status": "running",
+      "status": "success",
       "at": "2026-12-26T01:41:25.673Z",
-      "trigger": "schedule"
+      "trigger": "schedule",
+      "durationMs": 23149
     },
     {
       "runId": 49578970237,
@@ -126,17 +140,17 @@
     "version": "7.4.0"
   },
   "current": {
-    "version": "7.6.2",
-    "versionCode": 255070343,
-    "tag": "microg-re-7.6.2-4530bd",
-    "date": "2026-12-15T15:40:48.407Z",
-    "size": 113704551,
-    "sha256": "98a720b1cea6e1b507b2de634627be574993c3b92ec13bcaa411346678ea73a6",
-    "apk": "app.revanced.android.gms_255070343_4530bd.apk",
-    "url": "https://github.com/oxcl/relevance-demo/releases/download/microg-re-7.6.2-4530bd/app.revanced.android.gms_255070343_4530bd.apk",
+    "version": "8.0.0",
+    "versionCode": 255070352,
+    "tag": "microg-re-8.0.0-4530bd",
+    "date": "2026-12-26T01:41:48.674Z",
+    "size": 117881389,
+    "sha256": "3257caf9d6326b4e80336e7795ffdc1c1b84d39322743cbe553934ad400ac016",
+    "apk": "app.morphe.android.gms_255070352_4530bd.apk",
+    "url": "https://github.com/oxcl/relevance-demo/releases/download/microg-re-8.0.0-4530bd/app.morphe.android.gms_255070352_4530bd.apk",
     "patches": [],
     "tool": "none",
-    "sourceVersion": "7.6.2"
+    "sourceVersion": "8.0.0"
   },
   "configHash": "4530bd9c31b2355e",
   "attention": null,
